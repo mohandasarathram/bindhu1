@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login to Campus Bites to order food, track orders, and manage your student account.">
+  <title>Student Login | Campus Bites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Campus Bites home">
+        <div class="logo-icon">🍽</div>
+        <div class="logo-text">
+          <span class="logo-name">Campus <span>Bites</span></span>
+          <span class="logo-tagline">Smart College Canteen</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" data-page="index.html">Home</a>
+        <a href="menu.html" data-page="menu.html">Menu</a>
+        <a href="about.html" data-page="about.html">About</a>
+        <a href="orders.html" data-page="orders.html">My Orders</a>
+        <a href="contact.html" data-page="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-icon-btn" aria-label="Cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-13z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg>
+          <span class="cart-badge hidden">0</span>
+        </a>
+        <div id="navAuthDesktop"><a href="login.html" class="btn btn-primary btn-sm btn-login-desktop">Login</a></div>
+        <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="menu.html" data-page="menu.html">Menu</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="orders.html" data-page="orders.html">My Orders</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+      <a href="cart.html" data-page="cart.html">Cart</a>
+      <div class="mobile-nav-cta" id="navAuthMobile"><a href="login.html" class="btn btn-primary btn-sm" style="display:inline-flex;">Login / Register</a></div>
+    </div>
+  </header>
+
+  <section class="auth-section">
+    <div class="auth-layout">
+      <div class="auth-visual">
+        <div class="auth-visual-card">
+          <img class="auth-bg-img" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&q=80&auto=format&fit=crop" alt="Delicious food">
+          <div class="auth-visual-content">
+            <p style="font-weight:700; letter-spacing:1px; text-transform:uppercase; font-size:0.8rem; margin-bottom:14px; color:#FED7AA;">Welcome Back</p>
+            <h2>Good food is just a login away.</h2>
+            <p>Sign in to order your favourites, track your meals, and enjoy a smarter campus canteen experience.</p>
+            <div class="auth-perks">
+              <div class="auth-perk"><span class="perk-icon">⚡</span><span>Quick reorder from your history</span></div>
+              <div class="auth-perk"><span class="perk-icon">📦</span><span>Track orders in real time</span></div>
+              <div class="auth-perk"><span class="perk-icon">💰</span><span>Access student-friendly deals</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="auth-card">
+        <div class="auth-header">
+          <h1>Student Login</h1>
+          <p>New to Campus Bites? <a href="register.html">Create an account</a></p>
+        </div>
+
+        <div class="demo-credentials">
+          <strong>Demo Student Login:</strong><br>
+          Email: <code>student@campus.com</code> &nbsp;|&nbsp; Password: <code>student123</code>
+        </div>
+
+        <form id="loginForm" novalidate>
+          <div class="form-group">
+            <label for="loginIdentifier">Email or Student ID <span class="req">*</span></label>
+            <input type="text" id="loginIdentifier" class="form-control" placeholder="Enter email or student ID" required>
+            <div class="form-error" id="err-loginIdentifier">Please enter your email or student ID.</div>
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Password <span class="req">*</span></label>
+            <input type="password" id="loginPassword" class="form-control" placeholder="Enter your password" required>
+            <div class="form-error" id="err-loginPassword">Please enter your password.</div>
+          </div>
+          <div class="form-error" id="err-loginGeneral" style="margin-bottom:14px;">Invalid credentials. Please try again.</div>
+          <button type="submit" class="btn btn-primary btn-block">Login</button>
+        </form>
+
+        <div class="auth-divider">or</div>
+        <a href="admin.html" class="btn btn-outline btn-block">Go to Admin Portal</a>
+
+        <p class="auth-footer-note">This is a demo authentication system using browser LocalStorage. It is not secure for production use.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

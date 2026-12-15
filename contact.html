@@ -1,0 +1,267 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Campus Bites - get in touch, share feedback, or find our canteen location.">
+  <title>Contact Us | Campus Bites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Campus Bites home">
+        <div class="logo-icon">🍽</div>
+        <div class="logo-text">
+          <span class="logo-name">Campus <span>Bites</span></span>
+          <span class="logo-tagline">Smart College Canteen</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" data-page="index.html">Home</a>
+        <a href="menu.html" data-page="menu.html">Menu</a>
+        <a href="about.html" data-page="about.html">About</a>
+        <a href="orders.html" data-page="orders.html">My Orders</a>
+        <a href="contact.html" data-page="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-icon-btn" aria-label="Cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-13z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg>
+          <span class="cart-badge hidden">0</span>
+        </a>
+        <div id="navAuthDesktop"><a href="login.html" class="btn btn-primary btn-sm btn-login-desktop">Login</a></div>
+        <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="menu.html" data-page="menu.html">Menu</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="orders.html" data-page="orders.html">My Orders</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+      <a href="cart.html" data-page="cart.html">Cart</a>
+      <div class="mobile-nav-cta" id="navAuthMobile"><a href="login.html" class="btn btn-primary btn-sm" style="display:inline-flex;">Login / Register</a></div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+      <h1>Get in <span style="color:var(--primary);">Touch</span></h1>
+      <p>Have a question, suggestion, or feedback? We'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <section class="section section-cream">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info-panel">
+          <div class="contact-info-card reveal">
+            <div class="cic-icon">📍</div>
+            <div class="cic-body">
+              <h3>Visit Us</h3>
+              <p>Campus Bites Canteen, Ground Floor, Main Block,<br>ABC College Campus, Chennai - 600001</p>
+            </div>
+          </div>
+          <div class="contact-info-card reveal">
+            <div class="cic-icon">📞</div>
+            <div class="cic-body">
+              <h3>Call Us</h3>
+              <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+              <p style="font-size:0.8rem; margin-top:4px;">For orders & general enquiries</p>
+            </div>
+          </div>
+          <div class="contact-info-card reveal">
+            <div class="cic-icon">✉️</div>
+            <div class="cic-body">
+              <h3>Email Us</h3>
+              <p><a href="mailto:hello@campusbites.edu">hello@campusbites.edu</a></p>
+              <p style="font-size:0.8rem; margin-top:4px;">We'll get back to you soon</p>
+            </div>
+          </div>
+          <div class="contact-info-card reveal">
+            <div class="cic-icon">🕐</div>
+            <div class="cic-body">
+              <h3>Opening Hours</h3>
+              <p>Monday - Saturday: 7:30 AM to 6:30 PM<br>Sunday: Closed</p>
+            </div>
+          </div>
+
+          <div class="map-placeholder reveal">
+            <div class="map-icon">🗺️</div>
+            <h4>Find Us on Campus</h4>
+            <p>Main Block, Ground Floor &mdash; right next to the student common area. Follow the Campus Bites signs!</p>
+          </div>
+        </div>
+
+        <div class="contact-form-panel reveal">
+          <h2>Send Us a Message</h2>
+          <p class="panel-sub">Share your feedback, suggestions, or questions. We value every student's voice.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Your Name <span class="req">*</span></label>
+                <input type="text" id="contactName" class="form-control" placeholder="Enter your name" required>
+                <div class="form-error" id="err-contactName">Please enter your name.</div>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email Address <span class="req">*</span></label>
+                <input type="email" id="contactEmail" class="form-control" placeholder="you@college.edu" required>
+                <div class="form-error" id="err-contactEmail">Please enter a valid email.</div>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactSubject">Subject <span class="req">*</span></label>
+                <select id="contactSubject" class="form-control">
+                  <option value="Feedback">General Feedback</option>
+                  <option value="Food Quality">Food Quality</option>
+                  <option value="Order Issue">Order Issue</option>
+                  <option value="Suggestion">Suggestion</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contactRating">Rate Your Experience</label>
+                <select id="contactRating" class="form-control">
+                  <option value="5">★★★★★ Excellent</option>
+                  <option value="4">★★★★☆ Very Good</option>
+                  <option value="3">★★★☆☆ Good</option>
+                  <option value="2">★★☆☆☆ Fair</option>
+                  <option value="1">★☆☆☆☆ Needs Improvement</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message <span class="req">*</span></label>
+              <textarea id="contactMessage" class="form-control" placeholder="Write your message here..." rows="5" required></textarea>
+              <div class="form-error" id="err-contactMessage">Please enter your message (at least 10 characters).</div>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+
+          <div id="contactSuccess" class="hidden" style="margin-top:24px; padding:24px; background:#F0FDF4; border:1px solid #BBF7D0; border-radius:14px; text-align:center;">
+            <div style="font-size:2rem; margin-bottom:8px;">✅</div>
+            <h3 style="color:#166534; margin-bottom:6px; font-family:'Playfair Display',serif;">Message Sent!</h3>
+            <p style="color:#3F6212; font-size:0.92rem;">Thank you for your feedback. We appreciate you helping us make Campus Bites better.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🍽</div>
+            <div class="logo-text">
+              <span class="logo-name">Campus <span>Bites</span></span>
+              <span class="logo-tagline">Smart College Canteen</span>
+            </div>
+          </a>
+          <p>Your campus canteen, now online. Order fresh, delicious food and pick it up without the wait.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
+            <a href="https://www.facebook.com" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">fb</a>
+            <a href="https://www.twitter.com" class="social-link" aria-label="X" target="_blank" rel="noopener">X</a>
+            <a href="https://www.youtube.com" class="social-link" aria-label="YouTube" target="_blank" rel="noopener">YT</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="orders.html">My Orders</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Students</h4>
+          <ul>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="cart.html">My Cart</a></li>
+            <li><a href="orders.html">Track Order</a></li>
+            <li><a href="admin.html">Admin Portal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li><span class="fc-icon">📍</span><span>Campus Bites Canteen, Main Block, ABC College Campus, Chennai - 600001</span></li>
+            <li><span class="fc-icon">📞</span><span>+91 98765 43210</span></li>
+            <li><span class="fc-icon">✉️</span><span>hello@campusbites.edu</span></li>
+            <li><span class="fc-icon">🕐</span><span>Mon - Sat: 7:30 AM to 6:30 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Campus Bites. All rights reserved. Made with <span style="color:#F97316;">♥</span> for students.</p>
+        <p><a href="about.html">About</a> &nbsp;|&nbsp; <a href="contact.html">Feedback</a> &nbsp;|&nbsp; <a href="admin.html">Admin</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>
+    (function () {
+      const form = document.getElementById('contactForm');
+      if (!form) return;
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('contactName').value.trim();
+        const email = document.getElementById('contactEmail').value.trim();
+        const message = document.getElementById('contactMessage').value.trim();
+        const subject = document.getElementById('contactSubject').value;
+        const rating = Number(document.getElementById('contactRating').value);
+
+        let ok = true;
+        const nameOk = name.length >= 2;
+        document.getElementById('err-contactName').classList.toggle('show', !nameOk);
+        document.getElementById('contactName').classList.toggle('error', !nameOk);
+        ok = ok && nameOk;
+
+        const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        document.getElementById('err-contactEmail').classList.toggle('show', !emailOk);
+        document.getElementById('contactEmail').classList.toggle('error', !emailOk);
+        ok = ok && emailOk;
+
+        const msgOk = message.length >= 10;
+        document.getElementById('err-contactMessage').classList.toggle('show', !msgOk);
+        document.getElementById('contactMessage').classList.toggle('error', !msgOk);
+        ok = ok && msgOk;
+
+        if (!ok) { showToast('Please fix the highlighted fields.', 'error'); return; }
+
+        const messages = Storage.get('cb_messages', []);
+        messages.unshift({ id: 'm_' + Date.now(), name, email, subject, rating, message, date: new Date().toISOString() });
+        Storage.set('cb_messages', messages);
+
+        form.reset();
+        document.getElementById('contactSuccess').classList.remove('hidden');
+        showToast('Message sent successfully!', 'success');
+        setTimeout(() => { document.getElementById('contactSuccess').classList.add('hidden'); }, 6000);
+      });
+
+      // clear errors on input
+      ['contactName','contactEmail','contactMessage'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('input', () => {
+          el.classList.remove('error');
+          const err = document.getElementById('err-' + id);
+          if (err) err.classList.remove('show');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

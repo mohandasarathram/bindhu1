@@ -1,0 +1,166 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the Campus Bites menu - breakfast, south Indian, fast food, snacks, beverages and desserts at student-friendly prices.">
+  <title>Menu | Campus Bites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Campus Bites home">
+        <div class="logo-icon">🍽</div>
+        <div class="logo-text">
+          <span class="logo-name">Campus <span>Bites</span></span>
+          <span class="logo-tagline">Smart College Canteen</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" data-page="index.html">Home</a>
+        <a href="menu.html" data-page="menu.html">Menu</a>
+        <a href="about.html" data-page="about.html">About</a>
+        <a href="orders.html" data-page="orders.html">My Orders</a>
+        <a href="contact.html" data-page="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-icon-btn" aria-label="Cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-13z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg>
+          <span class="cart-badge hidden">0</span>
+        </a>
+        <div id="navAuthDesktop"><a href="login.html" class="btn btn-primary btn-sm btn-login-desktop">Login</a></div>
+        <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="menu.html" data-page="menu.html">Menu</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="orders.html" data-page="orders.html">My Orders</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+      <a href="cart.html" data-page="cart.html">Cart</a>
+      <div class="mobile-nav-cta" id="navAuthMobile"><a href="login.html" class="btn btn-primary btn-sm" style="display:inline-flex;">Login / Register</a></div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Menu</p>
+      <h1>Our <span style="color:var(--primary);">Delicious</span> Menu</h1>
+      <p>From quick breakfasts to hearty meals and sweet treats &mdash; find your next favourite campus bite.</p>
+    </div>
+  </section>
+
+  <section class="section section-cream" id="menuSection">
+    <div class="container">
+      <div class="menu-toolbar">
+        <div class="search-wrap">
+          <span class="search-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          </span>
+          <input type="text" id="menuSearch" placeholder="Search for dosa, burger, tea..." aria-label="Search menu">
+        </div>
+        <div class="toolbar-right">
+          <button class="filter-toggle" id="vegOnlyBtn" aria-pressed="false">🥬 Veg Only</button>
+          <button class="filter-toggle" id="popularOnlyBtn" aria-pressed="false">⭐ Popular</button>
+          <select class="sort-select" id="sortSelect" aria-label="Sort menu">
+            <option value="default">Sort: Recommended</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="category-pills" id="categoryPills">
+        <button class="pill active" data-category="all">All Items</button>
+        <button class="pill" data-category="Breakfast">Breakfast</button>
+        <button class="pill" data-category="South Indian">South Indian</button>
+        <button class="pill" data-category="North Indian">North Indian</button>
+        <button class="pill" data-category="Fast Food">Fast Food</button>
+        <button class="pill" data-category="Snacks">Snacks</button>
+        <button class="pill" data-category="Beverages">Beverages</button>
+        <button class="pill" data-category="Desserts">Desserts</button>
+      </div>
+
+      <p class="results-count" id="resultsCount">Showing <strong>0</strong> items</p>
+
+      <div class="food-grid" id="menuGrid">
+        <!-- Menu items rendered by JS -->
+      </div>
+
+      <div class="no-results hidden" id="noResults">
+        <div class="nr-icon">🍽️</div>
+        <h3>No items found</h3>
+        <p>Try a different search term or category filter.</p>
+        <button class="btn btn-primary btn-sm mt-16" id="clearFiltersBtn">Clear Filters</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🍽</div>
+            <div class="logo-text">
+              <span class="logo-name">Campus <span>Bites</span></span>
+              <span class="logo-tagline">Smart College Canteen</span>
+            </div>
+          </a>
+          <p>Your campus canteen, now online. Order fresh, delicious food and pick it up without the wait.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
+            <a href="https://www.facebook.com" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">fb</a>
+            <a href="https://www.twitter.com" class="social-link" aria-label="X" target="_blank" rel="noopener">X</a>
+            <a href="https://www.youtube.com" class="social-link" aria-label="YouTube" target="_blank" rel="noopener">YT</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="orders.html">My Orders</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Students</h4>
+          <ul>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="cart.html">My Cart</a></li>
+            <li><a href="orders.html">Track Order</a></li>
+            <li><a href="admin.html">Admin Portal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li><span class="fc-icon">📍</span><span>Campus Bites Canteen, Main Block, ABC College Campus, Chennai - 600001</span></li>
+            <li><span class="fc-icon">📞</span><span>+91 98765 43210</span></li>
+            <li><span class="fc-icon">✉️</span><span>hello@campusbites.edu</span></li>
+            <li><span class="fc-icon">🕐</span><span>Mon - Sat: 7:30 AM to 6:30 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Campus Bites. All rights reserved. Made with <span style="color:#F97316;">♥</span> for students.</p>
+        <p><a href="about.html">About</a> &nbsp;|&nbsp; <a href="contact.html">Feedback</a> &nbsp;|&nbsp; <a href="admin.html">Admin</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

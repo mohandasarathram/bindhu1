@@ -1,0 +1,191 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your Campus Bites student dashboard - view profile, order history and quick actions.">
+  <title>My Dashboard | Campus Bites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Campus Bites home">
+        <div class="logo-icon">🍽</div>
+        <div class="logo-text">
+          <span class="logo-name">Campus <span>Bites</span></span>
+          <span class="logo-tagline">Smart College Canteen</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" data-page="index.html">Home</a>
+        <a href="menu.html" data-page="menu.html">Menu</a>
+        <a href="about.html" data-page="about.html">About</a>
+        <a href="orders.html" data-page="orders.html">My Orders</a>
+        <a href="contact.html" data-page="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-icon-btn" aria-label="Cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-13z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg>
+          <span class="cart-badge hidden">0</span>
+        </a>
+        <div id="navAuthDesktop"><a href="login.html" class="btn btn-primary btn-sm btn-login-desktop">Login</a></div>
+        <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="menu.html" data-page="menu.html">Menu</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="orders.html" data-page="orders.html">My Orders</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+      <a href="cart.html" data-page="cart.html">Cart</a>
+      <div class="mobile-nav-cta" id="navAuthMobile"><a href="login.html" class="btn btn-primary btn-sm" style="display:inline-flex;">Login / Register</a></div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Dashboard</p>
+      <h1>My <span style="color:var(--primary);">Dashboard</span></h1>
+      <p>Manage your profile, view your orders, and reorder your favourites.</p>
+    </div>
+  </section>
+
+  <section class="section section-cream">
+    <div class="container">
+      <div class="dashboard-layout">
+        <aside class="dash-sidebar">
+          <div class="dash-user">
+            <div class="dash-avatar" id="dashAvatar">S</div>
+            <h3 id="dashUserName">Student Name</h3>
+            <p id="dashUserEmail">student@campus.com</p>
+          </div>
+          <nav class="dash-nav" aria-label="Dashboard navigation">
+            <a href="dashboard.html" class="active">👤 My Profile</a>
+            <a href="orders.html">📦 My Orders</a>
+            <a href="menu.html">🍽️ Browse Menu</a>
+            <a href="cart.html">🛒 My Cart</a>
+            <button type="button" id="logoutBtn">🚪 Logout</button>
+          </nav>
+        </aside>
+
+        <div class="dash-main">
+          <div class="dash-welcome">
+            <h2>Welcome back, <span id="dashName">Student</span>! 👋</h2>
+            <p>Ready for something delicious? Your campus canteen favourites are just a click away.</p>
+          </div>
+
+          <div class="dash-stats">
+            <div class="dash-stat-card">
+              <div class="ds-label">Total Orders</div>
+              <div class="ds-value" id="statTotalOrders">0</div>
+            </div>
+            <div class="dash-stat-card">
+              <div class="ds-label">Total Spent</div>
+              <div class="ds-value" id="statTotalSpent">₹0</div>
+            </div>
+            <div class="dash-stat-card">
+              <div class="ds-label">Last Order</div>
+              <div class="ds-value" style="font-size:1.2rem; padding-top:6px;" id="statLastOrder">—</div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel-title">Profile Information</h3>
+            <p class="panel-subtitle">Your registered student details.</p>
+            <div class="profile-info-grid">
+              <div class="profile-info-item">
+                <div class="pi-label">Full Name</div>
+                <div class="pi-value" id="profileName">—</div>
+              </div>
+              <div class="profile-info-item">
+                <div class="pi-label">Student ID</div>
+                <div class="pi-value" id="profileStudentId">—</div>
+              </div>
+              <div class="profile-info-item">
+                <div class="pi-label">Email Address</div>
+                <div class="pi-value" id="profileEmail">—</div>
+              </div>
+              <div class="profile-info-item">
+                <div class="pi-label">Phone Number</div>
+                <div class="pi-value" id="profilePhone">—</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:16px; flex-wrap:wrap; margin-bottom:8px;">
+              <div>
+                <h3 class="panel-title" style="margin-bottom:4px;">Recent Orders</h3>
+                <p class="panel-subtitle" style="margin-bottom:0;">Your latest orders at a glance.</p>
+              </div>
+              <a href="orders.html" class="btn btn-outline btn-sm">View All</a>
+            </div>
+            <div id="recentOrdersList" style="margin-top:10px;"></div>
+            <div class="hidden" id="noRecentOrders" style="padding:24px 0 6px; text-align:center; color:var(--text-muted);">
+              <p>No orders yet. <a href="menu.html" style="color:var(--primary); font-weight:700;">Order something tasty!</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🍽</div>
+            <div class="logo-text">
+              <span class="logo-name">Campus <span>Bites</span></span>
+              <span class="logo-tagline">Smart College Canteen</span>
+            </div>
+          </a>
+          <p>Your campus canteen, now online. Order fresh, delicious food and pick it up without the wait.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="orders.html">My Orders</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Students</h4>
+          <ul>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="cart.html">My Cart</a></li>
+            <li><a href="orders.html">Track Order</a></li>
+            <li><a href="admin.html">Admin Portal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li><span class="fc-icon">📍</span><span>Campus Bites Canteen, Main Block, ABC College Campus, Chennai - 600001</span></li>
+            <li><span class="fc-icon">📞</span><span>+91 98765 43210</span></li>
+            <li><span class="fc-icon">✉️</span><span>hello@campusbites.edu</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Campus Bites. All rights reserved. Made with <span style="color:#F97316;">♥</span> for students.</p>
+        <p><a href="about.html">About</a> &nbsp;|&nbsp; <a href="contact.html">Feedback</a> &nbsp;|&nbsp; <a href="admin.html">Admin</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,481 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Campus Bites - Smart College Canteen. Order fresh, delicious campus food online. Fast pickup, affordable prices, and great taste.">
+  <title>Campus Bites | Smart College Canteen & Online Food Ordering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Campus Bites home">
+        <div class="logo-icon">🍽</div>
+        <div class="logo-text">
+          <span class="logo-name">Campus <span>Bites</span></span>
+          <span class="logo-tagline">Smart College Canteen</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" data-page="index.html">Home</a>
+        <a href="menu.html" data-page="menu.html">Menu</a>
+        <a href="about.html" data-page="about.html">About</a>
+        <a href="orders.html" data-page="orders.html">My Orders</a>
+        <a href="contact.html" data-page="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-icon-btn" aria-label="Cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-13z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg>
+          <span class="cart-badge hidden">0</span>
+        </a>
+        <div id="navAuthDesktop">
+          <a href="login.html" class="btn btn-primary btn-sm btn-login-desktop">Login</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="menu.html" data-page="menu.html">Menu</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="orders.html" data-page="orders.html">My Orders</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+      <a href="cart.html" data-page="cart.html">Cart</a>
+      <div class="mobile-nav-cta" id="navAuthMobile">
+        <a href="login.html" class="btn btn-primary btn-sm" style="display:inline-flex;">Login / Register</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+    <div class="hero-decor hero-decor-a"></div>
+    <div class="hero-decor hero-decor-b"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-eyebrow"><span class="dot"></span> Fresh &bull; Fast &bull; Made for Students</div>
+        <h1>Your Campus Cravings, <span class="highlight">Delivered Fresh!</span></h1>
+        <p class="lead">Skip the queue and order your favourite canteen food online. From hot dosas to refreshing juices &mdash; Campus Bites brings delicious meals to your hands, right on time.</p>
+        <div class="hero-buttons">
+          <a href="menu.html" class="btn btn-primary">
+            <span>Explore Menu</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="menu.html#popular" class="btn btn-outline">Order Now</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="stat-num">20<span>+</span></div>
+            <div class="stat-label">Delicious Items</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-num">5<span> min</span></div>
+            <div class="stat-label">Avg. Prep Time</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-num">4.8<span>★</span></div>
+            <div class="stat-label">Student Rating</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=1000&q=80&auto=format&fit=crop" alt="Delicious campus food spread with pancakes and fresh ingredients" fetchpriority="high">
+        </div>
+        <div class="hero-float-card card-rating">
+          <div class="float-icon orange">⭐</div>
+          <div class="float-card-text">
+            <div class="fc-title">4.8/5 Rating</div>
+            <div class="fc-sub">Loved by students</div>
+          </div>
+        </div>
+        <div class="hero-float-card card-delivery">
+          <div class="float-icon green">🥗</div>
+          <div class="float-card-text">
+            <div class="fc-title">Fresh & Hygienic</div>
+            <div class="fc-sub">Made with care daily</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TRUST BAR ==================== -->
+  <div class="trust-bar">
+    <div class="container">
+      <div class="trust-items">
+        <div class="trust-item"><span class="t-icon">⚡</span> Quick Pickup</div>
+        <div class="trust-item"><span class="t-icon">🍃</span> Fresh Ingredients</div>
+        <div class="trust-item"><span class="t-icon">💰</span> Student-Friendly Prices</div>
+        <div class="trust-item"><span class="t-icon">📱</span> Easy Online Ordering</div>
+        <div class="trust-item"><span class="t-icon">♻️</span> Eco-Friendly Canteen</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CATEGORIES ==================== -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Browse by Category</span>
+        <h2>What Are You Craving?</h2>
+        <p>Explore our wide range of delicious options, freshly prepared every day at your campus canteen.</p>
+      </div>
+      <div class="category-grid reveal">
+        <a href="menu.html?category=Breakfast" class="category-card">
+          <div class="category-icon">🍳</div>
+          <h3>Breakfast</h3>
+          <p>Start fresh</p>
+        </a>
+        <a href="menu.html?category=South%20Indian" class="category-card">
+          <div class="category-icon">🥞</div>
+          <h3>South Indian</h3>
+          <p>Crispy & tasty</p>
+        </a>
+        <a href="menu.html?category=North%20Indian" class="category-card">
+          <div class="category-icon">🍛</div>
+          <h3>North Indian</h3>
+          <p>Hearty meals</p>
+        </a>
+        <a href="menu.html?category=Fast%20Food" class="category-card">
+          <div class="category-icon">🍔</div>
+          <h3>Fast Food</h3>
+          <p>Quick bites</p>
+        </a>
+        <a href="menu.html?category=Snacks" class="category-card">
+          <div class="category-icon">🥟</div>
+          <h3>Snacks</h3>
+          <p>Anytime munch</p>
+        </a>
+        <a href="menu.html?category=Beverages" class="category-card">
+          <div class="category-icon">🥤</div>
+          <h3>Beverages</h3>
+          <p>Cool & hot</p>
+        </a>
+        <a href="menu.html?category=Desserts" class="category-card">
+          <div class="category-icon">🍨</div>
+          <h3>Desserts</h3>
+          <p>Sweet treats</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TODAY'S SPECIAL ==================== -->
+  <section class="section section-cream" id="special">
+    <div class="container">
+      <div class="special-banner reveal">
+        <div class="special-content">
+          <span class="special-tag">🔥 Today's Special</span>
+          <h2>Masala Dosa Combo</h2>
+          <p>Our signature crispy masala dosa served with sambar, coconut chutney & a hot cup of filter coffee. The perfect campus meal to power your day!</p>
+          <div class="special-price">₹75 <span class="old">₹95</span></div>
+          <a href="menu.html" class="btn btn-white">Order Special Now</a>
+        </div>
+        <div class="special-img-wrap">
+          <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=900&q=80&auto=format&fit=crop" alt="Masala Dosa - Today's Special">
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== POPULAR ITEMS ==================== -->
+  <section class="section section-white" id="popular">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Student Favourites</span>
+        <h2>Popular on Campus</h2>
+        <p>The most loved dishes ordered by students every day. Fresh, tasty, and ready fast.</p>
+      </div>
+      <div class="food-grid" id="popularGrid">
+        <!-- Rendered by JS -->
+      </div>
+      <div class="section-footer-link reveal">
+        <a href="menu.html" class="btn btn-outline">View Full Menu <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BUDGET BITES ==================== -->
+  <section class="section section-cream" id="budget">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">💰 Budget Bites</span>
+        <h2>Tasty Food Under ₹50</h2>
+        <p>Delicious doesn't have to be expensive. Grab these student-friendly picks that are easy on your pocket.</p>
+      </div>
+      <div class="food-grid" id="budgetGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== OFFERS ==================== -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Special Offers</span>
+        <h2>Deals Made for Students</h2>
+        <p>Save more on every order with our campus-exclusive offers.</p>
+      </div>
+      <div class="offers-grid reveal">
+        <div class="offer-card">
+          <img class="offer-bg" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80&auto=format&fit=crop" alt="Coffee and breakfast combo">
+          <div class="offer-overlay" style="background: linear-gradient(to top, rgba(31,41,55,0.85), rgba(31,41,55,0.2));"></div>
+          <div class="offer-content">
+            <span class="offer-tag">Combo Deal</span>
+            <h3>Breakfast Combo</h3>
+            <p>Any dosa + filter coffee at just ₹75</p>
+          </div>
+        </div>
+        <div class="offer-card">
+          <img class="offer-bg" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&q=80&auto=format&fit=crop" alt="Pizza offer">
+          <div class="offer-overlay" style="background: linear-gradient(to top, rgba(154,52,18,0.85), rgba(154,52,18,0.15));"></div>
+          <div class="offer-content">
+            <span class="offer-tag">Student Favourite</span>
+            <h3>Snack Attack</h3>
+            <p>Buy any 2 snacks & get a free masala tea</p>
+          </div>
+        </div>
+        <div class="offer-card">
+          <img class="offer-bg" src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&q=80&auto=format&fit=crop" alt="Dessert offer">
+          <div class="offer-overlay" style="background: linear-gradient(to top, rgba(88,28,135,0.8), rgba(88,28,135,0.15));"></div>
+          <div class="offer-content">
+            <span class="offer-tag">Sweet Deal</span>
+            <h3>Dessert Treat</h3>
+            <p>Get gulab jamun at ₹25 on orders above ₹100</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY CHOOSE US ==================== -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Why Campus Bites</span>
+        <h2>More Than Just a Canteen</h2>
+        <p>We make campus dining smarter, faster, and more enjoyable for every student.</p>
+      </div>
+      <div class="why-grid reveal">
+        <div class="why-card">
+          <div class="why-icon">⚡</div>
+          <h3>Quick & Easy Ordering</h3>
+          <p>Browse the menu, add to cart, and place your order in seconds. No more waiting in long queues.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🥘</div>
+          <h3>Fresh & Hygienic Food</h3>
+          <p>Prepared daily with quality ingredients in a clean, hygienic campus kitchen you can trust.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">💸</div>
+          <h3>Affordable Prices</h3>
+          <p>Pocket-friendly meals designed for students, with budget bites and combo deals every day.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">📍</div>
+          <h3>Live Order Tracking</h3>
+          <p>Know exactly when your food is being prepared and when it's ready for pickup.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DAILY MENU / ECO ==================== -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Daily Menu</span>
+        <h2>What's Cooking Today</h2>
+        <p>A quick look at our canteen schedule so you can plan your meals ahead.</p>
+      </div>
+      <div class="daily-menu-grid reveal">
+        <div class="daily-card">
+          <div class="daily-card-img">
+            <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=800&q=80&auto=format&fit=crop" alt="Breakfast spread">
+            <span class="daily-time">7:30 AM – 10:30 AM</span>
+          </div>
+          <div class="daily-card-body">
+            <h3>🌅 Breakfast</h3>
+            <p>Idli, Poori Masala, Bread Omelette, Masala Tea, Filter Coffee</p>
+          </div>
+        </div>
+        <div class="daily-card">
+          <div class="daily-card-img">
+            <img src="https://images.unsplash.com/photo-1567337710282-00832b415979?w=800&q=80&auto=format&fit=crop" alt="Lunch thali">
+            <span class="daily-time">12:00 PM – 3:00 PM</span>
+          </div>
+          <div class="daily-card-body">
+            <h3>☀️ Lunch</h3>
+            <p>Veg Meals, Veg Biryani, Fried Rice, Masala Dosa, Fresh Juice</p>
+          </div>
+        </div>
+        <div class="daily-card">
+          <div class="daily-card-img">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&q=80&auto=format&fit=crop" alt="Evening snacks">
+            <span class="daily-time">3:30 PM – 6:00 PM</span>
+          </div>
+          <div class="daily-card-body">
+            <h3>🌇 Evening Snacks</h3>
+            <p>Samosa, Puffs, French Fries, Sandwich, Burger, Milkshake</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="eco-banner reveal">
+        <div class="eco-icon">🌿</div>
+        <div class="eco-content">
+          <h3>Our Eco-Friendly Canteen Pledge</h3>
+          <p>We care about our campus and our planet. Campus Bites encourages students to reduce food waste, carry reusable containers, and choose mindful portions. Together, we can make our campus greener &mdash; one meal at a time.</p>
+        </div>
+        <div class="eco-badge">Go Green 💚</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Student Love</span>
+        <h2>What Students Say</h2>
+        <p>Real feedback from students who use Campus Bites every day.</p>
+      </div>
+      <div class="testimonials-grid reveal">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"The masala dosa here is honestly the best on campus! Ordering online saves me so much time between classes. Super convenient."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div class="author-info">
+              <div class="name">Ananya R.</div>
+              <div class="role">B.Sc Computer Science</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"I love the Budget Bites section. Being able to grab a tasty snack under ₹50 is perfect for students. The app is really easy to use too!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">V</div>
+            <div class="author-info">
+              <div class="name">Vikram S.</div>
+              <div class="role">B.Com, 2nd Year</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★☆</div>
+          <p>"The live order tracking is such a cool feature. I know exactly when to pick up my food. No more standing around waiting!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">P</div>
+            <div class="author-info">
+              <div class="name">Priya M.</div>
+              <div class="role">BBA, 3rd Year</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA ==================== -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <h2>Hungry? Let's Fix That.</h2>
+        <p>Order your favourite campus food in just a few clicks. Fresh, fast, and made with love for students like you.</p>
+        <a href="menu.html" class="btn btn-primary">Browse the Menu</a>
+        <a href="register.html" class="btn btn-outline" style="border-color: rgba(255,255,255,0.5); color: white;">Create an Account</a>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🍽</div>
+            <div class="logo-text">
+              <span class="logo-name">Campus <span>Bites</span></span>
+              <span class="logo-tagline">Smart College Canteen</span>
+            </div>
+          </a>
+          <p>Your campus canteen, now online. Order fresh, delicious food and pick it up without the wait.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
+            <a href="https://www.facebook.com" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">fb</a>
+            <a href="https://www.twitter.com" class="social-link" aria-label="X" target="_blank" rel="noopener">X</a>
+            <a href="https://www.youtube.com" class="social-link" aria-label="YouTube" target="_blank" rel="noopener">YT</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="orders.html">My Orders</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Students</h4>
+          <ul>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="cart.html">My Cart</a></li>
+            <li><a href="orders.html">Track Order</a></li>
+            <li><a href="admin.html">Admin Portal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li><span class="fc-icon">📍</span><span>Campus Bites Canteen, Main Block, ABC College Campus, Chennai - 600001</span></li>
+            <li><span class="fc-icon">📞</span><span>+91 98765 43210</span></li>
+            <li><span class="fc-icon">✉️</span><span>hello@campusbites.edu</span></li>
+            <li><span class="fc-icon">🕐</span><span>Mon - Sat: 7:30 AM to 6:30 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Campus Bites. All rights reserved. Made with <span style="color:#F97316;">♥</span> for students.</p>
+        <p><a href="about.html">About</a> &nbsp;|&nbsp; <a href="contact.html">Feedback</a> &nbsp;|&nbsp; <a href="admin.html">Admin</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>
+    // Render popular and budget items on the homepage
+    document.addEventListener('DOMContentLoaded', function () {
+      const menu = getMenu();
+      const popular = menu.filter(i => i.popular).slice(0, 4);
+      const budget = menu.filter(i => i.price < 50).slice(0, 4);
+
+      const popularGrid = document.getElementById('popularGrid');
+      const budgetGrid = document.getElementById('budgetGrid');
+
+      if (popularGrid) popularGrid.innerHTML = popular.map(buildFoodCard).join('');
+      if (budgetGrid) budgetGrid.innerHTML = budget.map(buildFoodCard).join('');
+
+      // re-init reveal for dynamically added cards
+      initReveal();
+      refreshAddButtons();
+    });
+  </script>
+</body>
+</html>
